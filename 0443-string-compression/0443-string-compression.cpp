@@ -1,43 +1,42 @@
 class Solution {
 public:
     int compress(vector<char>& chars) {
-        string ans = "";
+
         int n = chars.size();
-        if(chars.size() == 1) 
-        {
-             ans += chars[0];
-            return ans.length();
-        };
-       
 
+        string temp = "";
 
-        for(int i = 0 ; i < n ; i++){
+        int i = 0;
+        while (i < n) {
+
             char ch = chars[i];
-            int j = i;
             int count = 0;
-            int maxCount = 0;
+            int j =i;
 
-            while(j < n && ch == chars[j] ){
-                count++;
+            while (j < n) {
+
+                if (ch == chars[j]) {
+                    count++;
+                } else {
+                    break;
+                }
                 j++;
             }
-            maxCount += max(maxCount , count);
-            ans += ch;
-            if(maxCount > 1){
-                ans += to_string(maxCount);
+
+            temp.push_back(ch);
+            if (count != 1) {
+
+                temp += (to_string(count));
             }
 
-            i = j-1;
-
-
-        }
-        int incount = 0;
-        for(int i  = 0 ; i < ans.size() ; i++){
-            chars[i] = ans[i];
-            incount++;
+            i = j;
         }
 
-        return incount;
-        
+        int m = temp.length();
+
+        for (int i = 0; i < m; i++) {
+            chars[i] = temp[i];
+        }
+        return m;
     }
 };
