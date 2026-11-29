@@ -2,30 +2,33 @@ class Solution {
 public:
     int countPalindromicSubsequence(string s) {
 
-        int n = s.size();
-        set<int> all;
+        int n = s.length();
+        set<char> all;
 
-        for(int i = 0 ; i < n ; i++){
-            all.insert(s[i]);
+
+        for(auto ch:s){
+            all.insert(ch);
         }
 
         int sum = 0;
 
-
-        for(auto ch : all){
+        for(auto ch:all){
             int first = s.find(ch);
-            int last =  s.rfind(ch);
+            int last = s.rfind(ch);
 
-            set<int> st;
+            set<int> unique_elements;
 
-            for(int j = first+1 ; j <= last-1 ; j++){
-                st.insert(s[j]);
+            for(int i = first+1 ; i <= last-1 ; i++){
+                unique_elements.insert(s[i]);
             }
 
-            sum += st.size();
+
+            sum += unique_elements.size();
         }
 
-        return sum;
+
+
+       return sum;
         
     }
 };
