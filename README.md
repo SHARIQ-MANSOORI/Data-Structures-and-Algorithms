@@ -83,6 +83,7 @@ A comprehensive collection of Data Structures and Algorithms implemented in C++ 
 | [0442-find-all-duplicates-in-an-array](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0628-maximum-product-of-three-numbers) |
 | [0724-find-pivot-index](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0724-find-pivot-index) |
+| [0875-koko-eating-bananas](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0904-fruit-into-baskets) |
 | [0912-sort-an-array](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0912-sort-an-array) |
 | [0930-binary-subarrays-with-sum](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0930-binary-subarrays-with-sum) |
@@ -214,6 +215,7 @@ A comprehensive collection of Data Structures and Algorithms implemented in C++ 
 | [0069-sqrtx](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0069-sqrtx) |
 | [0162-find-peak-element](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0268-missing-number) |
+| [0875-koko-eating-bananas](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/1004-max-consecutive-ones-iii) |
 | [1208-get-equal-substrings-within-budget](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/1208-get-equal-substrings-within-budget) |
 ## Prefix Sum
