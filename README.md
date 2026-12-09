@@ -271,6 +271,7 @@ A comprehensive collection of Data Structures and Algorithms implemented in C++ 
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0048-rotate-image) |
