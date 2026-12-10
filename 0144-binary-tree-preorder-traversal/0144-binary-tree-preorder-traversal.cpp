@@ -11,22 +11,38 @@
  */
 class Solution {
 public:
-    void fxn(TreeNode* root, vector<int>& temp){
-
-        if(root == NULL) return;
-
-        temp.push_back(root->val);
-        fxn(root->left , temp);
-        fxn(root->right , temp);
-    }
+    
     vector<int> preorderTraversal(TreeNode* root) {
 
         vector<int> temp;
         if(root == NULL) return temp;
 
-        fxn(root,temp);
+        stack <TreeNode*> st;
+
+        st.push(root);
+
+        while(!st.empty()){
+            
+            TreeNode* curr = st.top();
+
+            st.pop();
+
+            if(curr != NULL){
+                temp.push_back(curr->val);
+            }
+
+
+           
+            if(curr->right){
+                st.push(curr->right);
+            }
+
+             if(curr->left){
+                st.push(curr->left);
+            }
+
+        }
 
         return temp;
-        
     }
 };
