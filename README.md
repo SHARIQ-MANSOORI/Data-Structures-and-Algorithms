@@ -292,6 +292,7 @@ A comprehensive collection of Data Structures and Algorithms implemented in C++ 
 | [0628-maximum-product-of-three-numbers](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0628-maximum-product-of-three-numbers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/1248-count-number-of-nice-subarrays) |
 | [1759-count-number-of-homogenous-substrings](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/1759-count-number-of-homogenous-substrings) |
+| [3099-harshad-number](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/3099-harshad-number) |
 ## Dynamic Programming
 |  |
 | ------- |
