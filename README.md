@@ -77,6 +77,7 @@ A comprehensive collection of Data Structures and Algorithms implemented in C++ 
 | [0152-maximum-product-subarray](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0152-maximum-product-subarray) |
 | [0162-find-peak-element](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0162-find-peak-element) |
 | [0189-rotate-array](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0215-kth-largest-element-in-an-array) |
 | [0219-contains-duplicate-ii](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0219-contains-duplicate-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0240-search-a-2d-matrix-ii) |
@@ -286,6 +287,7 @@ A comprehensive collection of Data Structures and Algorithms implemented in C++ 
 | [0168-excel-sheet-column-title](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0168-excel-sheet-column-title) |
 | [0172-factorial-trailing-zeroes](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0268-missing-number) |
 | [0396-rotate-function](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0396-rotate-function) |
 | [0507-perfect-number](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0507-perfect-number) |
@@ -445,4 +447,24 @@ A comprehensive collection of Data Structures and Algorithms implemented in C++ 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0069-sqrtx) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
