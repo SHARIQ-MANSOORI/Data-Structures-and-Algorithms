@@ -349,6 +349,7 @@ A comprehensive collection of Data Structures and Algorithms implemented in C++ 
 | [0191-number-of-1-bits](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0268-missing-number) |
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/1930-unique-length-3-palindromic-subsequences) |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Trie
 |  |
 | ------- |
