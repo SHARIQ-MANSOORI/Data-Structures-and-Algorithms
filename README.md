@@ -66,6 +66,7 @@ A comprehensive collection of Data Structures and Algorithms implemented in C++ 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0015-3sum) |
+| [0018-4sum](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
@@ -183,6 +184,7 @@ A comprehensive collection of Data Structures and Algorithms implemented in C++ 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0015-3sum) |
+| [0018-4sum](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0148-sort-list) |
@@ -250,6 +252,7 @@ A comprehensive collection of Data Structures and Algorithms implemented in C++ 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0015-3sum) |
+| [0018-4sum](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0061-rotate-list](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0061-rotate-list) |
