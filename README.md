@@ -74,6 +74,7 @@ A comprehensive collection of Data Structures and Algorithms implemented in C++ 
 | [0041-first-missing-positive](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0041-first-missing-positive) |
 | [0048-rotate-image](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0056-merge-intervals) |
 | [0074-search-a-2d-matrix](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0074-search-a-2d-matrix) |
 | [0088-merge-sorted-array](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0118-pascals-triangle) |
@@ -187,6 +188,7 @@ A comprehensive collection of Data Structures and Algorithms implemented in C++ 
 | [0015-3sum](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0148-sort-list) |
 | [0215-kth-largest-element-in-an-array](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0215-kth-largest-element-in-an-array) |
@@ -485,4 +487,8 @@ A comprehensive collection of Data Structures and Algorithms implemented in C++ 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0204-count-primes) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
