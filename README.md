@@ -382,6 +382,7 @@ A comprehensive collection of Data Structures and Algorithms implemented in C++ 
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0175-combine-two-tables) |
+| [0176-second-highest-salary](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0176-second-highest-salary) |
 | [1757-recyclable-and-low-fat-products](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/1757-recyclable-and-low-fat-products) |
 ## Monotonic Stack
 |  |
