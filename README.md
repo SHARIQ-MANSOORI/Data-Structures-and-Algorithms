@@ -175,6 +175,7 @@ A comprehensive collection of Data Structures and Algorithms implemented in C++ 
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1544-make-the-string-great](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/1544-make-the-string-great) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1657-determine-if-two-strings-are-close](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/1657-determine-if-two-strings-are-close) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1704-determine-if-string-halves-are-alike](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/1704-determine-if-string-halves-are-alike) |
@@ -330,6 +331,7 @@ A comprehensive collection of Data Structures and Algorithms implemented in C++ 
 | [0962-maximum-width-ramp](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0962-maximum-width-ramp) |
 | [1021-remove-outermost-parentheses](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/1021-remove-outermost-parentheses) |
 | [1544-make-the-string-great](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/1544-make-the-string-great) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
@@ -375,6 +377,7 @@ A comprehensive collection of Data Structures and Algorithms implemented in C++ 
 | ------- |
 | [0020-valid-parentheses](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0020-valid-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/1021-remove-outermost-parentheses) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Database
 |  |
 | ------- |
