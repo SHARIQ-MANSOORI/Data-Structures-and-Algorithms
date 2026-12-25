@@ -94,6 +94,7 @@ A comprehensive collection of Data Structures and Algorithms implemented in C++ 
 | [0410-split-array-largest-sum](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0410-split-array-largest-sum) |
 | [0414-third-maximum-number](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0414-third-maximum-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0496-next-greater-element-i](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0496-next-greater-element-i) |
 | [0628-maximum-product-of-three-numbers](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0628-maximum-product-of-three-numbers) |
 | [0724-find-pivot-index](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0724-find-pivot-index) |
 | [0875-koko-eating-bananas](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0875-koko-eating-bananas) |
@@ -130,6 +131,7 @@ A comprehensive collection of Data Structures and Algorithms implemented in C++ 
 | [0242-valid-anagram](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0496-next-greater-element-i](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0496-next-greater-element-i) |
 | [0904-fruit-into-baskets](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0930-binary-subarrays-with-sum) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -327,6 +329,7 @@ A comprehensive collection of Data Structures and Algorithms implemented in C++ 
 | [0020-valid-parentheses](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0020-valid-parentheses) |
 | [0144-binary-tree-preorder-traversal](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0144-binary-tree-preorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0234-palindrome-linked-list) |
+| [0496-next-greater-element-i](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0496-next-greater-element-i) |
 | [0844-backspace-string-compare](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0844-backspace-string-compare) |
 | [0962-maximum-width-ramp](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0962-maximum-width-ramp) |
 | [1021-remove-outermost-parentheses](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/1021-remove-outermost-parentheses) |
@@ -389,6 +392,7 @@ A comprehensive collection of Data Structures and Algorithms implemented in C++ 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0496-next-greater-element-i](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0496-next-greater-element-i) |
 | [0962-maximum-width-ramp](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0962-maximum-width-ramp) |
 ## Divide and Conquer
 |  |
