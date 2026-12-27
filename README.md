@@ -390,6 +390,7 @@ A comprehensive collection of Data Structures and Algorithms implemented in C++ 
 | [0176-second-highest-salary](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0176-second-highest-salary) |
 | [0182-duplicate-emails](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0182-duplicate-emails) |
 | [0183-customers-who-never-order](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0183-customers-who-never-order) |
+| [0184-department-highest-salary](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0184-department-highest-salary) |
 | [1757-recyclable-and-low-fat-products](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/1757-recyclable-and-low-fat-products) |
 ## Monotonic Stack
 |  |
