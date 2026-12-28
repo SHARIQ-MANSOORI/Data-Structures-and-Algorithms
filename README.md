@@ -302,6 +302,7 @@ A comprehensive collection of Data Structures and Algorithms implemented in C++ 
 | [0048-rotate-image](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0168-excel-sheet-column-title) |
 | [0172-factorial-trailing-zeroes](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0189-rotate-array) |
@@ -316,6 +317,7 @@ A comprehensive collection of Data Structures and Algorithms implemented in C++ 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0119-pascals-triangle-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -508,4 +510,8 @@ A comprehensive collection of Data Structures and Algorithms implemented in C++ 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0056-merge-intervals) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/SHARIQ-MANSOORI/Data-Structures-and-Algorithms/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
